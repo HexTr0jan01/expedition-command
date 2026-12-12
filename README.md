@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/expedition-mark.svg" alt="Kiggy Labs Expedition Command" width="100%"></p>
+
 # Expedition Command
 **Kiggy Labs — Engineering Beyond the Sandbox**
 
@@ -23,3 +25,10 @@ Creator-reported gameplay tests demonstrated recruitment, squad orders, use of a
 - [Security](SECURITY.md)
 
 Source import and licence selection are pending. Do not redistribute this private prototype. Not affiliated with or endorsed by Keen Software House.
+
+## Development control centre
+[Open engineering tasks](https://github.com/HexTr0jan01/expedition-command/issues) · [Workflow](docs/WORKFLOW.md) · [Studio diary](devlogs/002-studio-identity.md) · [Diary template](devlogs/TEMPLATE.md)
+
+**Premium. Distinctive. Ambitious.**
+
+v0.2.0 implementation and gameplay verification pending. The header is a lightweight interim vector interpretation; approved cinematic artwork is pending upload.

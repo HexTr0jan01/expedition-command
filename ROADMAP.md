@@ -9,10 +9,11 @@
 ## Next development priorities
 - [ ] Regression-test world creation and loading
 - [ ] Improve cover selection, especially exposed squad members
-- [ ] Retest measured range and continuous movement on v0.2.1
+- [ ] Measure sustained movement and arrival distances on v0.2.3
 - [ ] Patrols and waypoint orders
 - [ ] Intelligent group movement and communication
-- [ ] Repeat v0.2.0 membership pass after updating to v0.2.1
+- [ ] Repeat the three-recruit restart check on v0.2.3
+- [ ] Run [Playtest 004](devlogs/004-breadcrumb.md) before deciding on doorway coordination or shared route memory
 ## Release preparation
 - [ ] Import and audit source
 - [ ] Record exact game and plugin versions

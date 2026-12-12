@@ -11,7 +11,7 @@ An independent, AI-assisted experimental NPC companion and squad command prototy
 Make expeditions feel collaborative through recruitable NPCs, responsive orders, dynamic cover, patrols and coordinated movement.
 
 ## Evidence so far
-Creator-reported gameplay tests demonstrated recruitment, squad orders, use of a lander as cover, and developer navigation overlays. Independent combat and NPC survival across a reload were observed; automatic squad membership restoration is not established.
+Creator-reported gameplay tests demonstrated recruitment, squad orders, use of a lander as cover, and developer navigation overlays. All three recruits rejoined after a full restart in v0.2.0. Longer journeys showed intermittent progress. [Read the v0.2.1 field report and retest plan](devlogs/003-continuous-travel.md).
 
 ## Project records
 - [Roadmap](ROADMAP.md)
@@ -31,4 +31,4 @@ Source import and licence selection are pending. Do not redistribute this privat
 
 **Premium. Distinctive. Ambitious.**
 
-v0.2.0 implementation and gameplay verification pending. The header is a lightweight interim vector interpretation; approved cinematic artwork is pending upload.
+v0.2.1 is a private local candidate. Offline checks passed. Gameplay verification is pending. The header is a lightweight interim vector interpretation; approved cinematic artwork is pending upload.

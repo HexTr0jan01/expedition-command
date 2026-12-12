@@ -1,0 +1,2 @@
+# Development diary 002 — Studio identity
+12 December 2026. Kiggy Labs selected The Frontier cinematic studio emblem and approved a complementary solar-amber Expedition Command brand concept. The project remains private. GitHub Issues now tracks source integration, regression testing, NPC persistence, cover, extended range, patrols, coordination, branding, diary and release readiness. The approved raster artwork is not yet uploaded; the repository header is a separate lightweight SVG interpretation. No gameplay changes claimed.

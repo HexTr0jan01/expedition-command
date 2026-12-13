@@ -13,3 +13,10 @@
 - One squad member may remain exposed during cover selection; reproduction pending.
 - v0.2.0 restored all three members on restart. Repeat after upgrading.
 - Game/API compatibility and performance limits unknown.
+
+## Current vehicle blockers — Playtests 006/007
+- #11 Boarding failed in both builds; two seat assignment exceptions in v0.2.5; nine detected passenger seats classified protected in v0.2.6.
+- #12 P4 terrain-grid crossing failure (~2.95–2.97 m distance, 0.80 m elevation); backward walking and failed Follow onto grid.
+- #13 Cargo persistence and capacity not yet verified.
+- #14 Preserve improved contrast; actionable failure reasons and menu simplification pending.
+- v0.2.7 is proposed/not installed. See [field report](devlogs/005-vehicle-expeditions.md).

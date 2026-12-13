@@ -10,12 +10,12 @@ An independent, AI-assisted experimental NPC companion and squad command prototy
 ## Vision
 Make expeditions feel collaborative through recruitable NPCs, responsive orders, dynamic cover, patrols and coordinated movement.
 
-## v0.2.3 · Project Breadcrumb
-**Offline checks passed · Playtest 004 pending** · Steam 4.1.1.97, Windows solo
+## Current development · 13 December 2026
+**Last playtested: v0.2.6 (Playtest 007) · Next: v0.2.7, pending local implementation and testing**
 
-All three recruits regrouped after the v0.2.2 wreck run, but 161 accepted movement requests included periods of stalled travel. The log recorded 21 stalls and 13 detours during the video. Breadcrumb gives each recruit a position on the player's recent walking route.
+Recruitment, route recording, exterior rally, entrance locking and the improved HUD have positive reported results. Cargo transfer quantities were recorded in Playtest 006 (202 units). Vehicle boarding is not yet functional: Playtest 007 detected nine passenger seats but classified all as protected, and terrain-to-grid crossing failed at P4.
 
-[Read the wreck results and run the Trail, Direct and Auto comparison](devlogs/004-breadcrumb.md) · [Previous travel report](devlogs/003-continuous-travel.md)
+[Field trial report and next test plan](devlogs/005-vehicle-expeditions.md) · [Earlier breadcrumb research](devlogs/004-breadcrumb.md)
 
 ## Project records
 - [Roadmap](ROADMAP.md)

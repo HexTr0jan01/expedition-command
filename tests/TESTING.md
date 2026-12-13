@@ -15,4 +15,12 @@ Use a disposable world or backed-up save. Record date, game build, plugin commit
 | T10 | Auto, Trail and Direct | Compare equivalent runs with Service 6 | [Playtest 004 pending](../devlogs/004-breadcrumb.md) |
 | T11 | Trail breaks | No airborne bridge, resume on ground, Hold clears target | Pending |
 
+| T12 | Passenger classification / isolated seating | Eligible passenger seat reserved and occupied; control seats protected | v0.2.6 failed: 9 detected / 0 available; #11 |
+| T13 | Terrain-grid crossing / ramp / level entry | Reach entrance, face travel direction, no stall; repeat Follow | v0.2.6 failed at P4; #12 |
+| T14 | Vehicle integration | Register, teach entrance, rally, board, travel, disembark, regroup | Partial in 006/007; boarding unverified |
+| T15 | Cargo | Transfer quantities correct, capacity respected, persist across reload | 202 units reported in 006; capacity/reload pending; #13 |
+| T16 | HUD readability and diagnostics | Retain approved contrast; clear actionable failure reasons | Palette approved in 007; diagnostics/menu changes pending; #14 |
+
+Do not carry forward pass results between versions without explicit re-verification. v0.2.7 is not yet installed.
+
 Repeat scenarios against exact build before release. Never treat subjective performance as a measured benchmark.

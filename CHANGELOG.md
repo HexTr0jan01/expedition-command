@@ -1,5 +1,26 @@
 # Changelog
 
+## Planned v0.2.7 · 13 December 2026
+- Correct passenger-seat classification; isolate seating test.
+- Improve ramp sampling, footing, facing, jump validation and Follow integration.
+- Refine movement speed/hesitation, menus and failure diagnostics.
+- Not implemented locally or live-tested; no release claimed.
+
+## v0.2.6 · 13 December 2026
+- Reported terrain-grid crossing, controlled jumps, seat fix, sequential boarding, disembark recovery, entrance locks and diagnostics.
+- High-contrast navy/gold/off-white/coral HUD approved by creator.
+- Playtest 007: route visualization, entrance lock and exterior rally passed; P4 crossing, Follow onto grid and seating failed (9 detected, 0 available).
+
+## v0.2.5 · 13 December 2026
+- Reported vehicle-relative routes, taught entrances, seat reservations, cargo distribution and HUD redesign.
+- Playtest 006: registration, recorded routes, rally and rejoining passed; boarding failed with two seat-assignment exceptions. 202 cargo units recorded across Finch and Mercer.
+
+## v0.2.4 · 12 December 2026
+- Threadline + Cargo: route following and initial inventory transfer support; Operation Trailblazer prepared for organic survival testing.
+- Exact Playtest 004/005 outcomes not recovered; capacity and persistence require repeatable verification.
+
+[Detailed field report](devlogs/005-vehicle-expeditions.md). Versions are reported local development builds, not GitHub releases.
+
 ## v0.2.3 · 12 December 2026 · Project Breadcrumb
 - Added Auto, Trail and Direct follow modes, individual trail progress and 2 m single-file targets.
 - Added trail markers, history reset, timed trials and local log comparison in the Field Guide.

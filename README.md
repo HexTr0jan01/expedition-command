@@ -7,6 +7,8 @@ An independent, AI-assisted experimental NPC companion and squad command prototy
 
 **Status:** Development preview · [Kiggy Labs field reports](https://expedition-command.hext0jan.chatgpt.site) · No public binary or supported installation yet.
 
+**Help choose the next test** · [Suggest a layout or vote on a suggestion](https://github.com/HexTr0jan01/expedition-command/issues/15) · [See the public roadmap](https://expedition-command.hext0jan.chatgpt.site/#roadmap)
+
 ## Vision
 Make expeditions feel collaborative through recruitable NPCs, responsive orders, dynamic cover, patrols and coordinated movement.
 

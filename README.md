@@ -5,17 +5,20 @@
 
 An independent, AI-assisted experimental NPC companion and squad command prototype for Space Engineers 2.
 
-**Status:** Private development. No public build or supported installation instructions yet.
+**Status:** Development preview · [Kiggy Labs field reports](https://expedition-command.hext0jan.chatgpt.site) · No public binary or supported installation yet.
 
 ## Vision
 Make expeditions feel collaborative through recruitable NPCs, responsive orders, dynamic cover, patrols and coordinated movement.
 
-## Current development · 13 December 2026
-**Last playtested: v0.2.6 (Playtest 007) · Next: v0.2.7, pending local implementation and testing**
+## Field update · 14 December 2026
 
-Recruitment, route recording, exterior rally, entrance locking and the improved HUD have positive reported results. Cargo transfer quantities were recorded in Playtest 006 (202 units). Vehicle boarding is not yet functional: Playtest 007 detected nine passenger seats but classified all as protected, and terrain-to-grid crossing failed at P4.
+**Last played in game — 0.2.8 · Latest local build — 0.2.9, offline verification passed**
 
-[Field trial report and next test plan](devlogs/005-vehicle-expeditions.md) · [Earlier breadcrumb research](devlogs/004-breadcrumb.md)
+In Playtest 009, Mercer walked from the sand to the deck of Mobile Outpost 02 in 10.55 seconds using a taught entrance. Separate developer-assisted tests confirmed passenger seating, release and a ride at 18 km/h. Three return attempts stopped at ramp marker P6. A narrow internal staircase stalled following, and the route from an upper seat to the exit was incomplete.
+
+0.2.9 adds a multi-sample ramp check, single-file deck following, reversible routes to passenger seats and better jump feedback. The next test is a complete round trip using ordinary Board and Exit commands. No autonomous vaults or deliberate drops yet.
+
+[Playtest 009 and verification plan](devlogs/006-interior-navigation.md) · [Vehicle experiments](devlogs/005-vehicle-expeditions.md) · [Breadcrumb research](devlogs/004-breadcrumb.md)
 
 ## Project records
 - [Roadmap](ROADMAP.md)
@@ -28,7 +31,7 @@ Recruitment, route recording, exterior rally, entrance locking and the improved 
 - [Contributing](CONTRIBUTING.md)
 - [Security](SECURITY.md)
 
-Source import and licence selection are pending. Do not redistribute this private prototype. Not affiliated with or endorsed by Keen Software House.
+Source import and licence selection are pending. This repository documents ongoing development. Not affiliated with or endorsed by Keen Software House.
 
 ## Development control centre
 [Open engineering tasks](https://github.com/HexTr0jan01/expedition-command/issues) · [Workflow](docs/WORKFLOW.md) · [Studio diary](devlogs/002-studio-identity.md) · [Diary template](devlogs/TEMPLATE.md)

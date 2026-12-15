@@ -12,7 +12,7 @@ Mercer reached S8 via a 55-point route in 48 seconds; ascent passed. Descent rem
 ## Playtest 012 · v0.2.11
 Mercer travelled from terrain to S8 in approximately 61 seconds on one ordinary Board command, without developer placement reported. Repeated seating and route recovery were observed, with health preserved. Return required intervention; P4 and hinge transitions remain unresolved. This is a boarding breakthrough, not a complete autonomous round trip.
 
-A 28-second, 2.5× speed, muted showcase was prepared from the trial. The creator supplied a Discord message link afterwards; the message content and publication status have not been independently checked here.
+A 28-second, 2.5× speed, muted showcase was prepared from the trial. The creator confirmed publication and provided the [Keen Discord showcase](https://discord.com/channels/125011928711036928/1333466297664798730/1582210279058710603). The message itself has not been independently inspected here.
 
 ## Next local candidate · v0.2.12.2 Pathfinder — Grid Intelligence
 v0.2.12 and v0.2.12.2 were reported built and verified offline. The latter adds a persistent vehicle-specific shared heatmap, directional and recruit-specific evidence, and an interactive Journey Map. The heatmap is observational only: it does not yet alter navigation decisions. In-game verification is pending.

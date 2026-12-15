@@ -17,10 +17,15 @@ Use a disposable world or backed-up save. Record date, game build, plugin commit
 
 | T12 | Passenger classification / isolated seating | Eligible passenger seat reserved and occupied; control seats protected | v0.2.6 failed: 9 detected / 0 available; #11 |
 | T13 | Terrain-grid crossing / ramp / level entry | Reach entrance, face travel direction, no stall; repeat Follow | v0.2.6 failed at P4; #12 |
-| T14 | Vehicle integration | Register, teach entrance, rally, board, travel, disembark, regroup | Partial in 006/007; boarding unverified |
+| T14 | Vehicle integration | Register, teach entrance, rally, board, travel, disembark, regroup | Ordinary terrain-to-S8 Board passed in 012 (~61 s); exit/return incomplete |
 | T15 | Cargo | Transfer quantities correct, capacity respected, persist across reload | 202 units reported in 006; capacity/reload pending; #13 |
 | T16 | HUD readability and diagnostics | Retain approved contrast; clear actionable failure reasons | Palette approved in 007; diagnostics/menu changes pending; #14 |
 
-Do not carry forward pass results between versions without explicit re-verification. v0.2.7 is not yet installed.
+Do not carry forward pass results between versions without explicit re-verification. Latest candidate v0.2.12.2 requires in-game verification.
+
+| T17 | Grid Intelligence Follow session | ~10 min on rover, all available recruits linked; compare successes/failures and direction/recruit evidence to recording | Pending Playtest 013; #27 |
+| T18 | Journey Map persistence / isolation | Shared per-grid observations survive save/reload and do not leak to another grid | Pending #27 |
+| T19 | Return / hinge regression | Ordinary Exit and regroup without intervention; record P4/hinge failures | Playtest 012 return required intervention |
+| T20 | Overlay regression | No repeated diagnostic exceptions; record count and duration | 25 exceptions in 010; latest unverified |
 
 Repeat scenarios against exact build before release. Never treat subjective performance as a measured benchmark.

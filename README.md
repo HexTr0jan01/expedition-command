@@ -12,15 +12,15 @@ An independent, AI-assisted experimental NPC companion and squad command prototy
 ## Vision
 Make expeditions feel collaborative through recruitable NPCs, responsive orders, dynamic cover, patrols and coordinated movement.
 
-## Field update · 14 December 2026
+## Field update · 15 December 2026
 
-**Last played in game — 0.2.8 · Latest local build — 0.2.9, offline verification passed**
+**Last playtested — v0.2.11 (Playtest 012) · Latest local candidate — v0.2.12.2 Pathfinder / Grid Intelligence, offline verification reported**
 
-In Playtest 009, Mercer walked from the sand to the deck of Mobile Outpost 02 in 10.55 seconds using a taught entrance. Separate developer-assisted tests confirmed passenger seating, release and a ride at 18 km/h. Three return attempts stopped at ramp marker P6. A narrow internal staircase stalled following, and the route from an upper seat to the exit was incomplete.
+Mercer boarded from planetary terrain to passenger seat S8 in approximately 61 seconds on one ordinary Board command. Repeated seating and route recovery were observed with health preserved. Return required intervention: P4 and hinge transitions remain unresolved. A complete autonomous expedition is not yet established.
 
-0.2.9 adds a multi-sample ramp check, single-file deck following, reversible routes to passenger seats and better jump feedback. The next test is a complete round trip using ordinary Board and Exit commands. No autonomous vaults or deliberate drops yet.
+Grid Intelligence adds an observational, persistent, shared vehicle-specific heatmap, directional/recruit evidence and an interactive Journey Map. It does not yet select routes based on learned evidence. Playtest 013 will follow the player around a rover with all available recruits for approximately ten minutes, then inspect and verify the evidence and persistence.
 
-[Playtest 009 and verification plan](devlogs/006-interior-navigation.md) · [Vehicle experiments](devlogs/005-vehicle-expeditions.md) · [Breadcrumb research](devlogs/004-breadcrumb.md)
+[Latest field report and Playtest 013](devlogs/007-grid-intelligence.md) · [Earlier interior research](devlogs/006-interior-navigation.md) · [Grid Intelligence task](https://github.com/HexTr0jan01/expedition-command/issues/27)
 
 ## Project records
 - [Roadmap](ROADMAP.md)

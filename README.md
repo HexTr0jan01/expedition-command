@@ -18,6 +18,8 @@ Make expeditions feel collaborative through recruitable NPCs, responsive orders,
 
 Mercer boarded from planetary terrain to passenger seat S8 in approximately 61 seconds on one ordinary Board command. Repeated seating and route recovery were observed with health preserved. Return required intervention: P4 and hinge transitions remain unresolved. A complete autonomous expedition is not yet established.
 
+[Watch the Playtest 012 showcase on Keen's Discord](https://discord.com/channels/125011928711036928/1333466297664798730/1582210279058710603) (28-second edited, accelerated demonstration; community post published by the creator; Discord access may be required).
+
 Grid Intelligence adds an observational, persistent, shared vehicle-specific heatmap, directional/recruit evidence and an interactive Journey Map. It does not yet select routes based on learned evidence. Playtest 013 will follow the player around a rover with all available recruits for approximately ten minutes, then inspect and verify the evidence and persistence.
 
 [Latest field report and Playtest 013](devlogs/007-grid-intelligence.md) · [Earlier interior research](devlogs/006-interior-navigation.md) · [Grid Intelligence task](https://github.com/HexTr0jan01/expedition-command/issues/27)

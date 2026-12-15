@@ -14,9 +14,15 @@
 - v0.2.0 restored all three members on restart. Repeat after upgrading.
 - Game/API compatibility and performance limits unknown.
 
-## Current vehicle blockers — Playtests 006/007
+## Historical vehicle blockers — Playtests 006/007
 - #11 Boarding failed in both builds; two seat assignment exceptions in v0.2.5; nine detected passenger seats classified protected in v0.2.6.
 - #12 P4 terrain-grid crossing failure (~2.95–2.97 m distance, 0.80 m elevation); backward walking and failed Follow onto grid.
 - #13 Cargo persistence and capacity not yet verified.
 - #14 Preserve improved contrast; actionable failure reasons and menu simplification pending.
-- v0.2.7 is proposed/not installed. See [field report](devlogs/005-vehicle-expeditions.md).
+- v0.2.7 was proposed at the time of this report; superseded.  See [field report](devlogs/005-vehicle-expeditions.md).
+
+## Current blockers — through Playtest 012
+- #11 Ordinary boarding demonstrated once (~61 seconds to S8); full exit/return and multi-passenger regression still open.
+- #12 Return required intervention; P4 and hinge transitions unresolved. Earlier P6 descent and stair failures remain useful regression cases.
+- #14 Playtest 010 recorded 25 overlay exceptions; repeat on latest build.
+- #27 Grid Intelligence v0.2.12.2 offline verification reported only; persistence, directional/recruit evidence and grid isolation need gameplay validation. No learned routing yet.

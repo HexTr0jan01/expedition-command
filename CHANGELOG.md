@@ -1,10 +1,31 @@
 # Changelog
 
-## Planned v0.2.7 · 13 December 2026
+## v0.2.12.2 · 15 December 2026 · Pathfinder — Grid Intelligence
+- Reported built and verified offline: persistent vehicle-specific shared heatmap, directional/recruit evidence and interactive Journey Map.
+- Observational only; no learned route selection or autonomous exploration claimed.
+- Playtest 013 pending. v0.2.12 also reported built and checked offline; exact intermediate changes not re-inspected.
+
+## v0.2.11 · Playtest 012
+- Ordinary Board command brought Mercer from terrain to S8 in ~61 seconds. Repeated seating and route recovery observed; health preserved.
+- Return required intervention; P4/hinge transitions remain unresolved.
+
+## v0.2.10 · Playtest 011
+- Reported built and checked offline. Mercer reached S8 on a 55-point route in 48 seconds; ascent passed, descent failed at 60 cm ramp / 40 cm stairs transitions.
+
+## v0.2.9 · Playtest 010
+- Four 0.94 m jumps, 80% health reported. Partial ramp ascent; P6 descent, stairs, route teaching and seating failed. 25 overlay exceptions; recordings 6–8 not reviewed.
+
+## v0.2.8 · Playtest 009
+- Taught terrain-to-deck entrance and separate developer-assisted seating/release and passenger travel at 18 km/h observed.
+
+[Field report](devlogs/007-grid-intelligence.md) · [Earlier report](devlogs/006-interior-navigation.md). No public binary.
+
+
+## v0.2.7 (historical proposal; exact implementation record unavailable) · 13 December 2026
 - Correct passenger-seat classification; isolate seating test.
 - Improve ramp sampling, footing, facing, jump validation and Follow integration.
 - Refine movement speed/hesitation, menus and failure diagnostics.
-- Not implemented locally or live-tested; no release claimed.
+- Status at time of proposal; later builds supersede this entry. No release claimed.
 
 ## v0.2.6 · 13 December 2026
 - Reported terrain-grid crossing, controlled jumps, seat fix, sequential boarding, disembark recovery, entrance locks and diagnostics.
